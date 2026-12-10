@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdelbaki1559.github.io/myportfolio/sitemap.xml
